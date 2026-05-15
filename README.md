@@ -1,3 +1,3 @@
 # ellipal-seed
 
-Ellipal 
+Ellipal Seed Phrase Recovery 
