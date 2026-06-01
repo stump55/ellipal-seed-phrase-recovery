@@ -1,3 +1,4 @@
 # Checksums
 
-Release 
+Release v1.0.0
+
