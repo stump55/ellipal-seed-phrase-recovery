@@ -2,4 +2,4 @@
 
 ## v1.0.0
 
-- Initial 
+- Initial release of `ellipal-seed` 
