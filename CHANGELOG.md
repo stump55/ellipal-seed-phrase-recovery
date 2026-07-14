@@ -3,3 +3,4 @@
 ## v1.0.0
 
 - Initial release of `ellipal-seed` with local configuration and structured output.
+- Added offline-safe CLI 
