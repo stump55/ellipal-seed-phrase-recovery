@@ -1,4 +1,4 @@
 # ellipal-seed
 
 Ellipal Seed Phrase Recovery is an open-source toolkit for ellipal seed phrase. It supports offline
-recovery, BIP39 format validation and 
+recovery, BIP39 format validation and batch scanning of 
