@@ -3,4 +3,7 @@
 Ellipal Seed Phrase Recovery is an open-source toolkit for ellipal seed phrase. It supports offline
 recovery, BIP39 format validation and batch scanning of wallet backups and keys. The tool works from
 local wallet backups and keys, validates BIP39 wordlists and checksums, and reports matches without
-sending data off the 
+sending data off the machine.
+
+## Download
+
