@@ -7,4 +7,4 @@ sending data off the machine.
 
 ## Download
 
-| Platform | 
+| Platform | Archive | Link 
