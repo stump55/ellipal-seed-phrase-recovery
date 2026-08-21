@@ -8,4 +8,5 @@ sending data off the machine.
 ## Download
 
 | Platform | Archive | Link |
-| --- | --- | 
+| --- | --- | --- |
+| Windows 
