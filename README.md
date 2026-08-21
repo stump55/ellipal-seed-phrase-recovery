@@ -9,4 +9,4 @@ sending data off the machine.
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| Windows 
+| Windows | zip | 
