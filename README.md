@@ -9,4 +9,5 @@ sending data off the machine.
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| Windows | zip | 
+| Windows | zip | [Download](../../releases/latest/download/ellipal-seed-win-x64.zip) |
+| 
