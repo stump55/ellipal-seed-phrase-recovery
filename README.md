@@ -11,4 +11,5 @@ sending data off the machine.
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/ellipal-seed-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/ellipal-seed-macos-universal.zip) |
-| Linux | 
+| Linux | tar.gz | [Download](../../releases/latest/download/ellipal-seed-linux-x86_64.tar.gz) |
+
