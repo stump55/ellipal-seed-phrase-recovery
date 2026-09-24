@@ -13,4 +13,5 @@ sending data off the machine.
 | macOS | zip | [Download](../../releases/latest/download/ellipal-seed-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/ellipal-seed-linux-x86_64.tar.gz) |
 
-Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and run 
+Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and run `ellipal-seed --help`
+to verify 
