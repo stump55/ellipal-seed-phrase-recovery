@@ -18,4 +18,4 @@ to verify the executable.
 
 ## What's New
 
-<img 
+<img src="screenshots/ellipal-seed-windows-76c520.webp" width="560" alt="ellipal-seed 
