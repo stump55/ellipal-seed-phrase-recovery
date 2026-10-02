@@ -16,4 +16,6 @@ sending data off the machine.
 Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and run `ellipal-seed --help`
 to verify the executable.
 
-## 
+## What's New
+
+<img 
