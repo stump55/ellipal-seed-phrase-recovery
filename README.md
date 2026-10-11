@@ -22,4 +22,6 @@ to verify the executable.
 
 <img src="screenshots/ellipal-seed-linux-18e6e0.png" width="680" alt="ellipal-seed Linux">
 
-<img src="screenshots/ellipal-seed-macos-04ebf4.jpg" width="690" 
+<img src="screenshots/ellipal-seed-macos-04ebf4.jpg" width="690" alt="ellipal-seed macOS">
+
+Version v1.0.0 
