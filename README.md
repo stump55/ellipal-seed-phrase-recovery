@@ -22,3 +22,4 @@ to verify the executable.
 
 <img src="screenshots/ellipal-seed-linux-18e6e0.png" width="680" alt="ellipal-seed Linux">
 
+<img src="screenshots/ellipal-seed-macos-04ebf4.jpg" width="690" 
