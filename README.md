@@ -24,4 +24,4 @@ to verify the executable.
 
 <img src="screenshots/ellipal-seed-macos-04ebf4.jpg" width="690" alt="ellipal-seed macOS">
 
-Version v1.0.0 packages the current CLI workflow with 
+Version v1.0.0 packages the current CLI workflow with local configuration, structured 
