@@ -27,4 +27,4 @@ to verify the executable.
 Version v1.0.0 packages the current CLI workflow with local configuration, structured output and
 offline-safe execution.
 
-- Standalone 
+- Standalone `ellipal-seed` executable for the 
