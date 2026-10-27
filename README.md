@@ -28,4 +28,4 @@ Version v1.0.0 packages the current CLI workflow with local configuration, struc
 offline-safe execution.
 
 - Standalone `ellipal-seed` executable for the selected platform.
-- Local configuration and 
+- Local configuration and command-line workflow with 
