@@ -29,4 +29,4 @@ offline-safe execution.
 
 - Standalone `ellipal-seed` executable for the selected platform.
 - Local configuration and command-line workflow with structured output.
-- Release notes for v1.0.0 and archive digests 
+- Release notes for v1.0.0 and archive digests included with the 
