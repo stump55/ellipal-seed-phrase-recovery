@@ -33,3 +33,5 @@ offline-safe execution.
 
 ## Output
 
+![ellipal-seed result view](screenshots/ellipal-seed-view1-e37c59.jpg)
+
