@@ -41,3 +41,4 @@ path. Review the summary and exit status before feeding generated files into oth
 ## Changelog
 
 Release notes for v1.0.0 and later builds live in [CHANGELOG.md](CHANGELOG.md). Checksums for
+published archives are listed 
