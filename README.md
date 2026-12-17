@@ -45,4 +45,4 @@ published archives are listed in [CHECKSUMS.md](CHECKSUMS.md).
 
 ## License
 
-Released under 
+Released under the [MIT](LICENSE) license.
